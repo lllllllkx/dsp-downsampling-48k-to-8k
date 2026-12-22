@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# notebook 运行时产物
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
